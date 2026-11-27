@@ -20,3 +20,6 @@ shiny::runApp()
 
 ## Notes
 Defaults are illustrative. The advanced mode's category mix is an input you set, and no external data is read.
+
+## How AI was used
+Built iteratively with Claude: I described what I wanted, reviewed the results, and refined it over many rounds. I write R myself, so I also edited and extended the code by hand along the way.
